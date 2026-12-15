@@ -75,6 +75,4 @@ login.php           User login
 register.php        Account registration
 ```
 
-## License
 
-No license has been specified for this project.
